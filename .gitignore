@@ -1,0 +1,7 @@
+target/
+.tools/
+.mvn/wrapper/apache-maven-*
+.idea/
+.vscode/
+*.log
+.tmp-*.json
